@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .chat-bubble {
+    @apply max-w-xs lg:max-w-md px-4 py-2 rounded-lg;
+  }
+  
+  .user-bubble {
+    @apply bg-primary-500 text-white ml-auto;
+  }
+  
+  .ai-bubble {
+    @apply bg-gray-100 text-gray-900 mr-auto;
+  }
+  
+  .voice-button {
+    @apply p-2 rounded-full transition-colors duration-200;
+  }
+  
+  .voice-button-recording {
+    @apply bg-red-500 text-white animate-pulse;
+  }
+  
+  .voice-button-idle {
+    @apply bg-gray-200 text-gray-600 hover:bg-gray-300;
+  }
+}
